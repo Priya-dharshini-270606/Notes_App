@@ -1,0 +1,87 @@
+/* =========================
+   NOTES PAGE
+========================= */
+
+.notes-container {
+  width: 500px;
+  background: #000000;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.notes-container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #5c5753;
+}
+
+/* Add Note Section */
+.add-note {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.add-note input,
+.add-note textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #000000;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.add-note textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.add-note button {
+  width: 140px;
+  margin: 0 auto;
+}
+
+/* Notes List */
+.notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Single Note Card */
+.note {
+  background: #8d8080;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.note h3 {
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.note p {
+  color: #000000;
+  font-size: 15px;
+}
+
+.note button {
+  background: #77b5b1;
+  width: 100px;
+  margin-top: 12px;
+}
+
+.note button:hover {
+  background: #f5f5f5;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .notes-container {
+    width: 95%;
+    padding: 20px;
+  }
+}
